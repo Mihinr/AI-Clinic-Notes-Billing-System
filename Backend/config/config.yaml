@@ -1,0 +1,7 @@
+---
+database:
+  url: "postgres://user:pass@localhost:5432/clinic"
+server:
+  port: 8080
+ai:
+  api_key: "YOUR_API_KEY_HERE"
